@@ -28,7 +28,7 @@ Each day is self-contained. To compile and run a solution, navigate to the speci
 ```sh
 cd src/<day>
 make
-./solution
+./solution < input.txt
 ```
 
 or
